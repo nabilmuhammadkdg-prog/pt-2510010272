@@ -57,21 +57,20 @@ int main() {
 
         // TODO 3: baca warna (char), jadikan huruf besar, ulangi selama bukan 'Y' atau 'T'.
         //         Pesan penolakan: "Hanya Y atau T. Berwarna (Y/T): "
-        cout << "Berwarna (Y/T): ";
+        cout << "Berwarna (Y/T):";
         cin >> warna;
-        warna = static_cast<char>(toupper(static_cast<unsigned char>(warna)));
-        while (warna != 'Y' && warna != 'T'){
+        warna = static_cast<char>(toupper(static_cast(unsigned char>(warna))));
+        while (warna != 'y' && warna != 'T'){
             if(cin.eof()){
                 return 1;
             }
             cin.clear();
             cin.ignore(1000, '\n');
-            cout << "Hanya Y atau T. Berwarna (Y/T) : ";
+            cout << "hanya y atau T. Berwarna (Y/T) : ";
             cin >> warna;
             warna = static_cast<char>(toupper(static_cast<unsigned char>(warna)));
-        }
-        cin.ignore(1000, '\n');
-
+         }
+         cin.ignore(1000, '\n');
         // TODO 4: tentukan harga per halaman dari jumlah halaman (kecil, sedang, besar) dan tambah
         //         penghitung kategorinya; biaya = halaman * harga, dikali 2 bila berwarna.
         int biaya = 0;
