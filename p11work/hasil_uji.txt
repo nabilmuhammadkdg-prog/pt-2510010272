@@ -1,0 +1,100 @@
+
+===== BIOSKOP - PEMESANAN TIKET =====
+1) Denah kursi
+2) Pesan tiket
+3) Batalkan pesanan
+4) Pendapatan
+0) Keluar
+Pilih menu (0-4): 
+DENAH KURSI  ([ ] kosong, [X] terisi)
+A1   [ ] Kosong    A2   [ ] Kosong    A3   [ ] Kosong    A4   [ ] Kosong    A5   [ ] Kosong    A6   [ ] Kosong
+B1   [ ] Kosong    B2   [ ] Kosong    B3   [ ] Kosong    B4   [ ] Kosong    B5   [ ] Kosong    B6   [ ] Kosong
+C1   [ ] Kosong    C2   [ ] Kosong    C3   [ ] Kosong    C4   [ ] Kosong    C5   [ ] Kosong    C6   [ ] Kosong
+D1   [ ] Kosong    D2   [ ] Kosong    D3   [ ] Kosong    D4   [ ] Kosong    D5   [ ] Kosong    D6   [ ] Kosong
+E1   [ ] Kosong    E2   [ ] Kosong    E3   [ ] Kosong    E4   [ ] Kosong    E5   [ ] Kosong    E6   [ ] Kosong
+
+===== BIOSKOP - PEMESANAN TIKET =====
+1) Denah kursi
+2) Pesan tiket
+3) Batalkan pesanan
+4) Pendapatan
+0) Keluar
+Pilih menu (0-4): 
+DENAH KURSI  ([ ] kosong, [X] terisi)
+A1   [ ] Kosong    A2   [ ] Kosong    A3   [ ] Kosong    A4   [ ] Kosong    A5   [ ] Kosong    A6   [ ] Kosong
+B1   [ ] Kosong    B2   [ ] Kosong    B3   [ ] Kosong    B4   [ ] Kosong    B5   [ ] Kosong    B6   [ ] Kosong
+C1   [ ] Kosong    C2   [ ] Kosong    C3   [ ] Kosong    C4   [ ] Kosong    C5   [ ] Kosong    C6   [ ] Kosong
+D1   [ ] Kosong    D2   [ ] Kosong    D3   [ ] Kosong    D4   [ ] Kosong    D5   [ ] Kosong    D6   [ ] Kosong
+E1   [ ] Kosong    E2   [ ] Kosong    E3   [ ] Kosong    E4   [ ] Kosong    E5   [ ] Kosong    E6   [ ] Kosong
+Pilih nomor kursi (1-30, 0 untuk batal) (0-30): Nama pemesan: Berhasil: kursi A1 dipesan atas nama Budi.
+
+===== BIOSKOP - PEMESANAN TIKET =====
+1) Denah kursi
+2) Pesan tiket
+3) Batalkan pesanan
+4) Pendapatan
+0) Keluar
+Pilih menu (0-4): 
+Tiket terpesan: 1
+Harga per tiket: Rp35000
+Total pendapatan: Rp35000
+
+===== BIOSKOP - PEMESANAN TIKET =====
+1) Denah kursi
+2) Pesan tiket
+3) Batalkan pesanan
+4) Pendapatan
+0) Keluar
+Pilih menu (0-4): 
+DENAH KURSI  ([ ] kosong, [X] terisi)
+A1   [X] Terisi    A2   [ ] Kosong    A3   [ ] Kosong    A4   [ ] Kosong    A5   [ ] Kosong    A6   [ ] Kosong
+B1   [ ] Kosong    B2   [ ] Kosong    B3   [ ] Kosong    B4   [ ] Kosong    B5   [ ] Kosong    B6   [ ] Kosong
+C1   [ ] Kosong    C2   [ ] Kosong    C3   [ ] Kosong    C4   [ ] Kosong    C5   [ ] Kosong    C6   [ ] Kosong
+D1   [ ] Kosong    D2   [ ] Kosong    D3   [ ] Kosong    D4   [ ] Kosong    D5   [ ] Kosong    D6   [ ] Kosong
+E1   [ ] Kosong    E2   [ ] Kosong    E3   [ ] Kosong    E4   [ ] Kosong    E5   [ ] Kosong    E6   [ ] Kosong
+Pilih nomor kursi (1-30, 0 untuk batal) (0-30): Kursi A1 sudah dipesan oleh Budi.
+
+===== BIOSKOP - PEMESANAN TIKET =====
+1) Denah kursi
+2) Pesan tiket
+3) Batalkan pesanan
+4) Pendapatan
+0) Keluar
+Pilih menu (0-4): 
+Tiket terpesan: 1
+Harga per tiket: Rp35000
+Total pendapatan: Rp35000
+
+===== BIOSKOP - PEMESANAN TIKET =====
+1) Denah kursi
+2) Pesan tiket
+3) Batalkan pesanan
+4) Pendapatan
+0) Keluar
+Pilih menu (0-4): 
+DENAH KURSI  ([ ] kosong, [X] terisi)
+A1   [X] Terisi    A2   [ ] Kosong    A3   [ ] Kosong    A4   [ ] Kosong    A5   [ ] Kosong    A6   [ ] Kosong
+B1   [ ] Kosong    B2   [ ] Kosong    B3   [ ] Kosong    B4   [ ] Kosong    B5   [ ] Kosong    B6   [ ] Kosong
+C1   [ ] Kosong    C2   [ ] Kosong    C3   [ ] Kosong    C4   [ ] Kosong    C5   [ ] Kosong    C6   [ ] Kosong
+D1   [ ] Kosong    D2   [ ] Kosong    D3   [ ] Kosong    D4   [ ] Kosong    D5   [ ] Kosong    D6   [ ] Kosong
+E1   [ ] Kosong    E2   [ ] Kosong    E3   [ ] Kosong    E4   [ ] Kosong    E5   [ ] Kosong    E6   [ ] Kosong
+Pilih nomor kursi yang dibatalkan (0 untuk kembali) (0-30): Pesanan Budi pada kursi A1 dibatalkan.
+
+===== BIOSKOP - PEMESANAN TIKET =====
+1) Denah kursi
+2) Pesan tiket
+3) Batalkan pesanan
+4) Pendapatan
+0) Keluar
+Pilih menu (0-4): 
+Tiket terpesan: 0
+Harga per tiket: Rp35000
+Total pendapatan: Rp0
+
+===== BIOSKOP - PEMESANAN TIKET =====
+1) Denah kursi
+2) Pesan tiket
+3) Batalkan pesanan
+4) Pendapatan
+0) Keluar
+Pilih menu (0-4): Terima kasih.
